@@ -6,7 +6,7 @@
    and files that did not change between versions copy across from the previous
    cache locally instead of downloading again. The old cache is only deleted once
    the fill is complete, so sounds and photos keep working offline the whole time. */
-const VERSION = 'athar2-59f8321c';
+const VERSION = 'athar3-59f8321c';
 const CACHE = 'athar-game-' + VERSION;
 const PRECACHE = [
   "./assets/index-5b4a28c7.css",
